@@ -1,5 +1,5 @@
 Last login: Fri Sep 23 01:43:23 on console
-MacBook-Air-de-hibou:~ hibou$ sudo dmesg | more
+MacBook:~ $ sudo dmesg | more
 Password:
 Longterm timer threshold: 1000 ms
 PMAP: PCID enabled
